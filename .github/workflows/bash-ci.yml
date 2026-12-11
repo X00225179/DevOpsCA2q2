@@ -1,7 +1,7 @@
 on:
  push:
   branches:
-     - main
+     - BASH-CI
   paths:
     -"hello.sh"
 jobs:
